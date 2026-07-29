@@ -1,0 +1,25 @@
+# React / Vite
+node_modules/
+dist/
+.env
+.env.*
+
+# Java / Spring Boot
+target/
+.mvn/
+
+# IDE
+.metadata/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
